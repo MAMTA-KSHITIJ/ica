@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services – Infra Core Alliance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Infra Core Alliance</div>
+
+    <nav id="menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="mobile-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="inner-hero">
+    <h1>Our Services</h1>
+</section>
+
+<section class="services-page">
+
+    <div class="service-item">
+        <h3>Land Acquisition</h3>
+        <p> strategic identification, legal due diligence and evaluation of land parcels.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>Research & Development</h3>
+        <p>Market studies, feasibility reports, pricing analysis, and competitor research.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>Project Planning</h3>
+        <p>Concept planning, budgeting, scheduling, execution frameworks.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>Architectural Consulting</h3>
+        <p>Partnering with top architects to create functional and aesthetic designs.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>Brand Leasing</h3>
+        <p>Retail, F&B, lifestyle, and entertainment brand tie-ups.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>Marketing & Branding</h3>
+        <p>Brand identity creation, advertising, and campaign management.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>Social Media Management</h3>
+        <p>Digital presence building with tailored content strategies.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>HR & Finance Consulting</h3>
+        <p>HR processes, staff training, financial planning and management systems.</p>
+    </div>
+
+    <div class="service-item">
+        <h3>Sales Support</h3>
+        <p>Sales strategy, team management, training, onsite support & closures.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2025 Infra Core Alliance. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

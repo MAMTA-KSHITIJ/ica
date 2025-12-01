@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infra Core Alliance – Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Infra Core Alliance</div>
+
+    <nav id="menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="mobile-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Transforming Projects into Profitable Landmarks</h1>
+    <p>Complete real estate consultancy for developers — from land acquisition to branding, leasing, and sales execution.</p>
+
+    <a href="contact.html" class="cta-btn">Contact Us</a>
+</section>
+
+<!-- SHORT ABOUT -->
+<section class="home-about">
+    <h2>Who We Are</h2>
+    <p>
+        Infra Core Alliance (ICA) is a full-service real estate consultancy offering integrated 
+        solutions including land acquisition, project planning, branding, leasing, marketing, 
+        and sales support. We help developers create efficient, profitable, and market-winning projects.
+    </p>
+    <a href="about.html" class="cta-btn">Learn More</a>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="services-preview">
+    <h2>Our Key Services</h2>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+            <h3>Land Acquisition</h3>
+            <p>Strategic land sourcing and due diligence for developers.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Project Planning</h3>
+            <p>Concept development, budgeting, scheduling & execution.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Brand Leasing</h3>
+            <p>Retail, F&B, and lifestyle brand onboarding for commercial spaces.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Sales Support</h3>
+            <p>Sales strategy, staffing, training & execution.</p>
+        </div>
+
+    </div>
+
+    <a href="services.html" class="cta-btn">View All Services</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Infra Core Alliance. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

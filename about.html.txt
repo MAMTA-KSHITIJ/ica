@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About – Infra Core Alliance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Infra Core Alliance</div>
+
+    <nav id="menu">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="mobile-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="inner-hero">
+    <h1>About Infra Core Alliance</h1>
+</section>
+
+<section class="about-page">
+    <h2>Who We Are</h2>
+
+    <p>
+        Infra Core Alliance (ICA) is a comprehensive real estate consultancy firm dedicated to 
+        delivering strategic, research-backed, and performance-driven solutions to developers.
+        We guide projects from concept to completion with expertise in land acquisition, planning, 
+        architectural coordination, brand leasing, marketing, operations, and sales execution.
+    </p>
+
+    <h2>Our Vision</h2>
+    <p>To be a leading consultancy recognized for innovation, integrated solutions, and strategic excellence, turning every project into a landmark development.</p>
+
+    <h2>Our Mission</h2>
+    <ul>
+        <li>Deliver deep market insights through research and feasibility studies.</li>
+        <li>Provide end-to-end project support from land identification to sales.</li>
+        <li>Create strong brand identities through marketing & leasing strategies.</li>
+        <li>Enhance operational efficiency through HR & finance guidance.</li>
+        <li>Foster long-term, value-oriented collaborations.</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 Infra Core Alliance. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
